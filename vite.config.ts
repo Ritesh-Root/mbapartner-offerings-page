@@ -12,4 +12,7 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Force-enable nitro for deploys outside the Lovable editor (e.g. Vercel) and
+  // target Vercel's Build Output API so SSR routes are served (not 404).
+  nitro: { preset: "vercel" },
 });
